@@ -38,7 +38,7 @@
   header.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(10,11,16,.7);border-bottom:1px solid var(--line)}
   .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
   .brand{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.01em}
-  .logo{width:22px;height:22px;border-radius:6px;background:conic-gradient(from 200deg,var(--accent),var(--accent-2),var(--accent));box-shadow:0 0 24px rgba(124,243,196,.35)}
+  .logo{width:22px;height:22px;border-radius:6px;margin-top:6px;}
   nav.links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
   nav.links a:hover{color:var(--text)}
   .cta{font-size:13px;border:1px solid var(--line-2);padding:9px 14px;border-radius:999px;color:var(--text);transition:.2s}
@@ -169,7 +169,9 @@
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <div class="brand"><div class="logo"></div> Trisandya</div>
+    <div class="brand"><div >
+      <img class="logo" src="https://avatars.githubusercontent.com/u/120643220?s=200&v=4" />
+    </div> Trisandya</div>
     <nav class="links">
       <a href="#product">Product</a>
       <a href="#architecture">Architecture</a>
