@@ -46,6 +46,8 @@
   header.nav{position:sticky;top:0;z-index:50;backdrop-filter:blur(14px);background:rgba(10,11,16,.7);border-bottom:1px solid var(--line)}
   .nav-inner{display:flex;align-items:center;justify-content:space-between;height:64px}
   .brand{display:flex;align-items:center;gap:10px;font-weight:600;letter-spacing:-.01em}
+  .app-logo{display:block;width:72px;height:72px;border-radius:18px;margin:0 auto 22px;box-shadow:0 10px 30px rgba(0,0,0,.35)}
+  .app-logo-sm{width:44px;height:44px;border-radius:11px;vertical-align:middle;margin-right:12px;margin-top:-6px}
   .logo{width:22px;height:22px;border-radius:6px;margin-top:6px;}
   nav.links{display:flex;gap:28px;font-size:14px;color:var(--muted)}
   nav.links a:hover{color:var(--text)}
@@ -213,6 +215,7 @@
 <!-- HERO -->
 <section class="hero" style="border-top:0;padding-top:110px">
   <div class="wrap hero-inner">
+    <img class="app-logo" src="/fitgoal-logo.svg" alt="Fitgoal app logo" width="72" height="72" />
     <span class="eyebrow">Trisandya Technology Solutions</span>
     <h1 class="title serif">Making everyday movement a <em>shared game</em>.</h1>
     <p class="lede">We build Fitgoal, a social fitness app that turns your daily steps into challenges, leaderboards and streaks with friends.</p>
@@ -227,7 +230,7 @@
 <section id="fitgoal">
   <div class="wrap">
     <div class="section-head">
-      <div><span class="eyebrow">Our product</span><h2 class="serif">Fitgoal.</h2></div>
+      <div><span class="eyebrow">Our product</span><h2 class="serif"><img class="app-logo-sm" src="/fitgoal-logo.svg" alt="" width="44" height="44" />Fitgoal.</h2></div>
       <p class="desc">Most step counters are lonely. Fitgoal puts your daily activity in a shared context: a goal for today, a challenge to join, friends to keep up with, and a leaderboard that shows exactly how many steps separate you from the next place.</p>
     </div>
     <div class="split">
@@ -245,7 +248,7 @@
         <div class="h serif">Android first</div>
         <ul>
           <li>Steps are read from Health Connect on Android, with no extra wearable required.</li>
-          <li>Built for India first, with sign-in by phone number and one-time password.</li>
+          <li>Built for India first, with sign-in with Google or with your email and a verification code.</li>
           <li>iOS with Apple Health is planned after the Android launch.</li>
         </ul>
       </div>
@@ -279,7 +282,7 @@
       <p class="desc">Setup takes a minute. After that, the app keeps itself up to date in the background.</p>
     </div>
     <div class="flow four">
-      <div class="step"><h5>Sign in</h5><p>Use your phone number and a one-time password. Fitgoal is for adults aged 18 and over.</p></div>
+      <div class="step"><h5>Sign in</h5><p>Use your Google account, or your email with a verification code. Fitgoal is for adults aged 18 and over.</p></div>
       <div class="step"><h5>Connect Health Connect</h5><p>Allow read access to steps, distance and active calories. The first sync imports the last 30 days.</p></div>
       <div class="step"><h5>Join a challenge</h5><p>Pick a public challenge, or create a private one and share the code with friends.</p></div>
       <div class="step"><h5>Climb the board</h5><p>Your steps update standings automatically. Earn points and badges along the way.</p></div>
