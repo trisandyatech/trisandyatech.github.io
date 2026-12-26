@@ -11,6 +11,7 @@ Company site for Trisandya Technology Solutions Private Limited (makers of Fitgo
 ## Rules and gotchas
 
 - **Work on the `aia` branch and keep it.** Commit and push to `origin/aia`. Do not merge `aia` into `main` or switch the repo to `main` unless asked; `main` is a separate, older state.
+- **Pushing to `aia` publishes immediately.** GitHub Pages is set to serve the `aia` branch (root), and each push triggers a "pages build and deployment" run.
 - Open `index.html` in a browser to check changes before pushing.
 - Keep the Fitgoal description consistent with `../fitgoal/fitgoal-web` (the product site at fitgoal.app).
 - Cloudflare may cache a 404 for a new path. If a new file 404s after deploy, purge that URL.
@@ -18,7 +19,7 @@ Company site for Trisandya Technology Solutions Private Limited (makers of Fitgo
 
 ## Development and deployment
 
-There is no build. Open `index.html` in a browser to check changes. The custom domain comes from `CNAME`. Which branch GitHub Pages serves is set in the repo's Pages settings, so check there before assuming a push goes live. DNS for `www.trisandya.com` is on Cloudflare.
+There is no build. Open `index.html` in a browser to check changes. The custom domain comes from `CNAME`. GitHub Pages serves the `aia` branch (legacy branch publishing, no custom workflow needed). Check a push's progress with `gh run list -R trisandyatech/trisandyatech.github.io`. DNS for `www.trisandya.com` is on Cloudflare.
 
 ## Workflow
 
